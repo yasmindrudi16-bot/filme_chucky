@@ -26,3 +26,4 @@ Caso queira enviar uma opinião, comentário ou sugestão sobre o site, utilize 
  Obrigado por visitar meu projeto!!
 
 Espero que você tenha gostado do site e que também seja fã do Chucky!"# portiolio" 
+"# portiolio" 
